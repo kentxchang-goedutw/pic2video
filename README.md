@@ -5,7 +5,6 @@
 本專案已準備好打包為單一 exe：
 
 - exe 內含 `ffmpeg`、`ffprobe` 與必要 DLL
-- exe 內含中文字型 `NotoSansTC-VF.ttf`
 - exe 使用 Windows 圖示 `assets/app.ico`
 - exe 啟動與匯出影片時不顯示 CMD 視窗
 - 匯出進度以程式介面上的進度條顯示
@@ -75,8 +74,6 @@ python ".\多功能圖片影音製作器for_exe_加字幕C槽V4.py"
 - `ico.png`：程式視窗圖示
 - `assets/app.ico`：exe 檔案圖示
 - `ffmpeg/bin/`：ffmpeg、ffprobe 與 DLL
-- `fonts/NotoSansTC-VF.ttf`：字幕用中文字型
-- `licenses/`：第三方元件授權文字
 - `多功能圖片影音製作器V4.3.spec`：PyInstaller 打包設定
 - `build_exe.ps1`：一鍵打包腳本
 
@@ -106,7 +103,7 @@ python -m PyInstaller --clean --noconfirm ".\多功能圖片影音製作器V4.3.
 - `console=False`：不開 CMD 視窗
 - `icon=assets/app.ico`：套用 exe 圖示
 - `ffmpeg/bin` 被加入 `binaries`：讓 exe 內含 ffmpeg 與 DLL
-- `fonts/NotoSansTC-VF.ttf` 被加入 `datas`：讓字幕不依賴其他電腦的中文字型
+
 
 ## 四、軟體使用教學
 
@@ -179,18 +176,9 @@ output_video.mp4
 
 自行打包的 exe 沒有程式碼簽章時，Windows 或防毒軟體可能提示未知來源。若要公開發佈，建議使用程式碼簽章憑證簽署 exe。
 
-### 字幕在其他電腦會不會缺字？
-
-已將 `NotoSansTC-VF.ttf` 打包進 exe，程式會優先使用內含字型，降低其他電腦缺中文字型的問題。
 
 ### 為什麼沒有 CMD 視窗？
 
 PyInstaller 使用 `console=False` 打包，程式內部呼叫 ffmpeg/ffprobe 時也使用 Windows 隱藏子程序參數，因此匯出時不會跳出額外 CMD 視窗。
 
-## 六、第三方元件與授權
 
-- ffmpeg：授權文字見 `licenses/FFmpeg-LICENSE.txt`
-- Noto Sans TC：授權文字見 `licenses/NotoSansTC-LICENSE.txt`
-- PyQt5、PyInstaller、Pillow：依各套件授權條款使用
-
-若要對外公開散布 exe，請確認使用情境符合 ffmpeg build、PyQt5 與相關套件授權。
