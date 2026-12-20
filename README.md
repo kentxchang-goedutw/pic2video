@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **新版 V6 已推出！** 全新介面，新增圖片微平移、9:16 直式、字幕自動換行與影片縮圖等功能，並可開啟 V5 專案檔。
+> 👉 [下載最新版](https://github.com/kentxchang-goedutw/Pic2Video_tools_V6/releases/latest)　｜　[查看新版說明](https://github.com/kentxchang-goedutw/Pic2Video_tools_V6)
+
 # 多功能圖片影音製作器 V4.3
 
 這是一個 Windows 桌面工具，可將多張圖片、影片片段、個別音訊、背景音樂、轉場與字幕合成為 MP4 影片。
